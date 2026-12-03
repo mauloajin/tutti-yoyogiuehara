@@ -1,0 +1,25 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "source": "https://www.google.com/maps?cid=16011772958937112789",
+    "csvName": "tutti 代々木上原 イタリアンレストラン",
+    "statusText": "臨時休業",
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=16011772958937112789",
+    "https://non-capiscono-niente.jp/",
+    "https://www.instagram.com/tutti_uehara/"
+  ],
+  "photoSource": {
+    "folder": "1VBWqq-f-NQLcqw6cxRtLXud7WyHRe3r5",
+    "hero": null,
+    "detail": null
+  },
+  "omissions": [
+    "Google CSVに残る通常時間は休業前の情報として分離し、公開の通常時間と構造化データには使用しない。",
+    "Instagram直接取得が制限されているため最新投稿・再開予定は未確認。恒久閉店とは断定しない。"
+  ]
+}
